@@ -1,6 +1,6 @@
 # Hi, I'm Umar 👋
 
-I'm a fullstack developer building real-world web applications — from idea to deployment USING AI (claude code, etc).
+I'm a fullstack developer building real-world web applications — from idea to deployment USING AI (claude code, Perplexity etc).
 
 ---
 
