@@ -15,7 +15,7 @@ A ride-hailing marketplace for intercity routes in Nigeria. Drivers post trips, 
 
 ---
 
-### ((https://765-crm.vercel.app/)) · [Live](#)
+### ((https://765-crm.vercel.app/)) · [Live](#)   Demo (https://drive.google.com/file/d/1VgXrt6IoLA8r8mivRQ_YxmmQCk3A9Q6o/view?usp=drive_link)
 A SaaS CRM dashboard UI implementation based on a Figma design — multi-section layout covering sales, field operations, brokerage, workforce KPIs, and project management.
 
 - **Stack:** React, TypeScript, shadcn/ui, Radix UI, Recharts, MUI, Tailwind CSS
