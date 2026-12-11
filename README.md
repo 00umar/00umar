@@ -1,6 +1,6 @@
 # Hi, I'm Umar
 
-Fullstack developer shipping production apps end-to-end — from database to deployed UI.
+Fullstack developer using AI shipping production apps end-to-end — from database to deployed UI.
 Currently building AI-powered systems on top of computer vision and LLM pipelines.
 
 ---
